@@ -5,14 +5,14 @@
 <div align="center">
 
   <!-- ┌─────────────────────── Header / Hero Section ──────────────────────┐ -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1000&color=00FFAA&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+YOUR_NAME;Full-Stack+Developer+%7C+AI+Enthusiast;Building+cool+things+on+the+internet" alt="Hero typing animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1000&color=00FFAA&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+CHOR NARIN;Full-Stack+Developer+%7C+AI+Enthusiast;Building+cool+things+on+the+internet" alt="Hero typing animation" />
 
   <!-- Badges ────────────────────────────────────────────────────────────── -->
   <p>
-    <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Repositories-?-%230a8?style=for-the-badge&logo=stackexchange&logoColor=white" alt="Repos"></a>
-    <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?color=2366d1&label=Followers&logo=github&style=for-the-badge" alt="Followers"></a>
-    <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-    <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="https://github.com/Chor-Narin?tab=repositories"><img src="https://img.shields.io/badge/Repositories-?-%230a8?style=for-the-badge&logo=stackexchange&logoColor=white" alt="Repos"></a>
+    <a href="https://github.com/Chor-Narin"><img src="https://img.shields.io/github/followers/Chor-Narin?color=2366d1&label=Followers&logo=github&style=for-the-badge" alt="Followers"></a>
+    <img src="https://chor-narin.vercel.app/?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+    <a href="https://www.linkedin.com/in/chor-narin-525119238/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
     <a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"></a>
   </p>
 
@@ -42,7 +42,7 @@
 
 <p align="center">
   <!-- You can find icons here: https://github.com/tandpfun/skill-icons#readme -->
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,python,django,postgres,mongodb,redis,docker,kubernetes,aws,gcp,git,github,vscode,figma,linux&perline=8" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,python,django,postgres,mongodb,redis,docker,aws,gcp,git,github,vscode,figma,linux&perline=8" alt="Tech stack icons" />
 </p>
 
 <!-- ┌──────────────────────────── Projects ───────────────────────────────┐ -->
